@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "transcribe-so",
+  "name": "Transcribe so",
+  "version": "1.0.0",
+  "description": "Find who said what and exactly when in a YouTube video, podcast or recording: transcripts with speakers and timestamps, chapters, quotes, subtitles and translations, from the agents you run in Orca. Sign in with your own transcribe.so account.",
+  "author": {
+    "name": "transcribe.so",
+    "url": "https://transcribe.so"
+  },
+  "homepage": "https://transcribe.so/agent",
+  "repository": "https://github.com/transcribe-so/transcribe-orca-plugin",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "transcribe-so",
+        "url": "https://transcribe.so/mcp"
+      }
+    ]
+  }
+}
